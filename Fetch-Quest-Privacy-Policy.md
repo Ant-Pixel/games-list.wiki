@@ -1,0 +1,1 @@
+Fetch Quest collects user email, user id, and user name to generate player scoreboards.  Fetch Quest will not share any data with any 3rd party or external entities.
